@@ -1,24 +1,12 @@
 {
-  "name": "belajarjs",
+  "name": "belajarjs-root",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "private": true,
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node public/server.js",
+    "install-public": "npm install --prefix public"
   },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/Heber2308/belajarjs.git"
-  },
-  "keywords": [],
+  "description": "Root package to run the public server.js",
   "author": "",
-  "license": "ISC",
-  "type": "commonjs",
-  "bugs": {
-    "url": "https://github.com/Heber2308/belajarjs/issues"
-  },
-  "homepage": "https://github.com/Heber2308/belajarjs#readme",
-  "dependencies": {
-    "express": "^5.1.0"
-  }
+  "license": "ISC"
 }
